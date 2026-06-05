@@ -10,9 +10,11 @@
 
 ---
 
-## 🚀 Live Demos
-*   **Production Live Preview**: [EcoRoute Analytics Platform](https://ais-pre-ayxqtuptk3cp4aykghdzsj-75951056981.asia-east1.run.app)
-*   **Staging Environment**: [EcoRoute Development Server](https://ais-dev-ayxqtuptk3cp4aykghdzsj-75951056981.asia-east1.run.app)
+## 🚀 Live Demo
+
+[🌐 View Live Application](https://ecoroute-analytics.onrender.com)
+
+[📂 View Source Code](https://github.com/sriharshapriya21-rgb/EcoRoute-Analytics)
 
 ---
 
