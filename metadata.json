@@ -1,0 +1,6 @@
+{
+  "name": "EcoRoute Analytics",
+  "description": "AI-Powered Municipal Waste Intelligence & Decision Support Platform for smart city operations, dynamic routing, predictive modeling, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
