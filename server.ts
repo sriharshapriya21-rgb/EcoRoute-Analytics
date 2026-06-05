@@ -15,7 +15,7 @@ import {
   generateMachineLearningForecast,
   generateSmartRecommendations,
   SEED_ZONES
-} from './src/data';
+} from './src/data.ts';
 
 const app = express();
 const PORT = 3000;
