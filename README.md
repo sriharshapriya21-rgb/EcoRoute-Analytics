@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 Live Demo
+## 🚀 Live Demo  (May take ~30 seconds to wake on first visit)
 
 [🌐 View Live Application](https://ecoroute-analytics.onrender.com)
 
